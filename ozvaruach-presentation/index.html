@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="An interactive talk from HiBob BT Platform on data, knowledge and the Company Brain."><title>What AI needs to know | HiBob BT Platform</title><link rel="stylesheet" href="deck.css"><script defer src="deck.js"></script></head>
+<body>
+<header class="top">
+  <div class="brand"><img class="hibob" src="assets/hibob.svg" alt="HiBob"><span class="brandline"></span><img class="bt" src="assets/bt-mark.png" alt=""><span class="bt-label">BT Platform</span><span class="brandline partner-divider" aria-hidden="true"></span><img class="partner-logo" src="assets/oz-veruah.webp" alt="עוז ורוח"></div>
+  <button type="button" id="full" class="quiet">Full screen</button>
+</header>
+<main id="stage">
+<section class="slide cover active" id="opening" aria-labelledby="title">
+ <div class="layout cover-layout"><div><h1 id="title" tabindex="-1">What AI<br>needs to <em>know</em></h1><p class="dek">How an AI learns what your company means, what to trust, and when to act.</p><div class="credit">Reut Einav &amp; Alon Arbiv</div></div>
+ <svg class="cover-art" viewBox="0 0 480 460" role="img" aria-label="Separate signals connect to form a shared understanding"><defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#ee164f" opacity=".27"/></pattern></defs><path d="M67 68h322v285h-58l-60 44-15-44H67z" fill="#f8d6df"/><path d="M101 93h341v239h-47v38l-56-38H101z" fill="#ee164f"/><path d="M269 101h173v231h-47v38l-56-38h-70z" fill="url(#dots)"/><g stroke="#fff" stroke-width="4" fill="none"><path d="M159 160h70v51h94v62h65M151 264h78v-53M323 211h65M323 211v-57h65"/></g><g fill="#fff"><circle cx="159" cy="160" r="10"/><circle cx="151" cy="264" r="10"/><circle cx="229" cy="211" r="12"/><circle cx="323" cy="211" r="12"/><circle cx="388" cy="154" r="10"/><circle cx="388" cy="211" r="10"/><circle cx="388" cy="273" r="10"/></g></svg>
+ </div>
+ <aside class="speaker">Ask the room what an AI tool would need to know before it could help a new teammate.</aside>
+</section>
+<section class="slide cast" id="team" aria-labelledby="team-h" hidden>
+ <div class="layout"><div class="intro"><p class="eyebrow">Meet the lineup</p><h2 id="team-h" tabindex="-1">The people and assistants behind the talk</h2></div>
+ <div class="cast-grid" id="cast-grid">
+  <figure class="tile freddie" data-portrait="freddie" style="--d:3"><div class="frame"><img src="assets/freddie.webp" alt=""></div><figcaption lang="he" dir="rtl">פרדי</figcaption></figure>
+  <figure class="tile" data-portrait="reut" style="--d:8"><div class="frame"><img src="assets/reut.webp" alt=""></div><figcaption>Reut</figcaption></figure>
+  <figure class="tile" data-portrait="frida" style="--d:1"><div class="frame"><img src="assets/frida-avatar.png" alt=""></div><figcaption>Frida</figcaption></figure>
+  <figure class="tile" data-portrait="alon" style="--d:6"><div class="frame"><img src="assets/alon.webp" alt=""></div><figcaption>Alon</figcaption></figure>
+  <div class="tile logo-tile" style="--d:0"><img src="assets/bt-platform.png" alt="BT Platform"></div>
+  <figure class="tile" data-portrait="aviyahu" style="--d:5"><div class="frame"><img src="assets/aviyahu-new.jpg" alt=""></div><figcaption lang="he" dir="rtl">אביהוא</figcaption></figure>
+  <figure class="tile hector" data-portrait="hector" style="--d:2"><div class="frame"><img src="assets/hector-avatar.png" alt=""></div><figcaption>Hector</figcaption></figure>
+  <figure class="tile" data-portrait="shauli" style="--d:4"><div class="frame"><img src="assets/shauli-new.jpg" alt=""></div><figcaption lang="he" dir="rtl">שאולי</figcaption></figure>
+  <div class="tile question-tile" aria-label="Surprise guest" style="--d:7"><span aria-hidden="true">?</span></div>
+ </div>
+ <audio id="intro-audio" src="assets/intro-retro-80s.wav" preload="auto" aria-hidden="true"></audio>
+ <div class="inline-actions"><button class="quiet" id="replay" type="button">Replay intro</button><button class="quiet" id="sound" type="button" aria-pressed="true">Sound on</button><span class="audio-hint" id="intro-hint" aria-live="polite" hidden>Press Replay intro to enable sound.</span></div>
+ </div><aside class="speaker">Let the portraits appear before advancing. Replay intro restarts the sequence.</aside>
+</section>
+<section class="slide" id="definitions" aria-labelledby="defs-h" hidden>
+ <div class="layout"><p class="eyebrow">What is data? What is knowledge?</p><h2 id="defs-h" tabindex="-1">When does a fact become useful?</h2>
+ <div class="defs">
+ <article><h3>Data</h3><div class="statement">A recorded fact</div><p>A number, a name or a time from a system.</p></article>
+ <article><h3>Information</h3><div class="statement">A fact with context</div><p>What the fact measures, where it came from and when it was recorded.</p></article>
+ <article><h3>Knowledge</h3><div class="statement">Knowing what to do with it</div><p>Rules and experience help you decide what to do next.</p></article>
+ </div><p class="take">What was recorded? What does it mean? What should we do with it?</p></div>
+ <aside class="speaker">Ask for a number that would mean nothing without its label. Then ask what else someone needs to know before acting on it.</aside>
+</section>
+<section class="slide pizza" id="news" aria-labelledby="news-h" hidden>
+ <div class="layout"><h2 id="news-h" tabindex="-1">Just a regular day @ HiBob</h2>
+ <div class="pizza-chat" aria-label="Fictional team lunch conversation">
+  <div class="pizza-channel"><b># team-lunch</b><span>Frida, Hector, Reut and Alon</span></div>
+  <div class="pizza-thread" aria-live="polite">
+   <article class="pizza-msg"><img src="assets/frida-avatar.png" alt=""><div><strong>Frida</strong><time>12:01</time><p>Let’s surprise the team with pizza. How many people are in the office?</p></div></article>
+   <article class="pizza-msg" data-pizza="1" hidden><img src="assets/hector-avatar.png" alt=""><div><strong>Hector</strong><time>12:01</time><p>Wi-Fi says 24 devices.</p></div></article>
+   <article class="pizza-msg" data-pizza="2" hidden><img src="assets/frida-avatar.png" alt=""><div><strong>Frida</strong><time>12:02</time><p>Great. Ordering pizza for 24 people!</p></div></article>
+   <article class="pizza-msg" data-pizza="3" hidden><img src="assets/reut.webp" alt=""><div><strong>Reut</strong><time>12:30</time><img class="pizza-photo" src="assets/pizza-for-the-printer.webp" alt="Around ten coworkers look at empty plates while an office printer and several cell phones have pizza at their place settings."></div></article>
+   <article class="pizza-msg" data-pizza="4" hidden><img src="assets/alon.webp" alt=""><div><strong>Alon</strong><time>12:31</time><p>Guys, next time just say you want pizza! :)</p></div></article>
+  </div>
+ </div>
+ <div class="inline-actions"><button id="pizza-next" type="button">Next message</button></div>
+ <p class="take" id="pizza-take" hidden><strong>Data:</strong> 24 connections. <strong>Context:</strong> they’re devices, not diners. <strong>Knowledge:</strong> ask who wants lunch, then order for those people.</p></div>
+ <aside class="speaker">Pause after the order for 24. Ask the room what the device count actually measures before revealing the photo. This is a fictional conversation.</aside>
+</section>
+<section class="slide" id="aws" aria-labelledby="aws-h" hidden>
+ <div class="layout"><p class="eyebrow">From a real work process</p><h2 id="aws-h" tabindex="-1">When is an invoice overdue?</h2><p class="sub">In an AWS keynote demo, an agent had to count overdue invoices. It found two rules for two different jobs.</p>
+ <div class="aws-cols">
+  <article><span class="kicker">Payment retry</span><span class="big">14 <small>days</small></span><p>When to try collecting a payment again.</p><span class="score">8 invoices</span><p>The agent applied this rule to the overdue question. It answered the wrong question.</p></article>
+  <article class="good"><span class="kicker">Overdue status</span><span class="big">5 <small>days</small></span><p>When an invoice counts as overdue.</p><span class="score" id="aws-score" aria-live="polite">?</span><p id="aws-explain">What changes if the agent knows which rule applies?</p></article>
+ </div><div class="inline-actions"><button id="aws-reveal" type="button">Reveal the second result</button><a class="source" href="https://www.youtube.com/watch?v=ELLEbQ2o83M&amp;t=5663s" target="_blank" rel="noopener">AWS re:Invent Data &amp; AI Keynote (vendor demo)</a></div>
+ <p class="take">Finding a document and knowing when its rule applies are different skills.</p></div>
+ <aside class="speaker">Explain the invoice question before revealing the second answer. Ask which rule applies and how the audience could verify it. This example comes from the AWS keynote.</aside>
+</section>
+<section class="slide bridge" id="bridge" aria-labelledby="bridge-h" hidden>
+ <div class="layout"><p class="eyebrow">What these examples tell us</p><h2 id="bridge-h" tabindex="-1">People and processes turn data<br>into usable knowledge</h2>
+ <div class="bridge-line"><div><span>DATA</span><b>What happened</b></div><div class="bridge-center"><span>PEOPLE + PROCESS</span><b>Agree on the rule.<br>Keep it current.</b></div><div><span>KNOWLEDGE</span><b>What it means here</b></div></div>
+ <p class="take">AI can propose a rule. The people who own the work decide whether it applies.</p></div>
+ <aside class="speaker">Ask who can confirm the headcount or explain the invoice rule. Use both examples to show where human judgment belongs.</aside>
+</section>
+<section class="slide" id="reliable" aria-labelledby="reliable-h" hidden>
+ <div class="layout"><p class="eyebrow">What it looks like at work</p><h2 id="reliable-h" tabindex="-1">Who decides a lead is ready for Sales?</h2><p class="sub">A lead record says “meeting booked.” Does that mean Sales should take it?</p>
+ <div class="responsibility"><article><div class="index">01</div><h3>People define it</h3><p>Sales and Marketing agree what qualifies, who accepts the handoff and what to do with exceptions.</p></article>
+ <article><div class="index">02</div><h3>Process makes it repeatable</h3><p>Publish the rule with an owner. Test it on known cases. Review changes before release.</p></article>
+ <article><div class="index">03</div><h3>AI uses it</h3><p>Check the current record against the approved rule. Show the evidence. Flag gaps or request approval before an action.</p></article></div>
+ <p class="take">In your first tech role, ask who owns the rule and what a correct answer looks like.</p></div>
+ <aside class="speaker">Ask what separates booking a meeting from accepting it. Have the room name the rule, its owner and one exception. This is an illustrative example.</aside>
+</section>
+<section class="slide architecture" id="brain" aria-labelledby="brain-h" hidden>
+ <div class="layout"><p class="eyebrow">The Company Brain</p><h2 id="brain-h" tabindex="-1">One foundation, many ways to work</h2><p class="sub">We connect the knowledge behind HiBob’s AI tools in one governed foundation.</p>
+ <div class="architecture-body">
+ <div class="arch" aria-label="Architecture layers, from data to workspaces">
+ <button type="button" class="arch-node top-node" data-layer="surface" aria-pressed="false"><b>Workspaces</b><span>Assistants, chat and business apps</span></button>
+ <button type="button" class="arch-node skill-node" data-layer="skill" aria-pressed="false"><b>Ways to work</b><span>Skills, playbooks and approved workflows</span></button>
+ <div class="arch-foundation"><span class="arch-tag">COMPANY BRAIN</span>
+  <button type="button" class="arch-node" data-layer="knowledge" aria-pressed="true"><b>Business knowledge</b><span>Metrics, definitions, relationships and operating rules</span></button>
+  <button type="button" class="arch-node" data-layer="data" aria-pressed="false"><b>Governed data factory</b><span>Analytical + operational data, with source context</span></button>
+ </div></div>
+ <div class="arch-explain" aria-live="polite"><span class="kicker" id="arch-kicker">SHARED KNOWLEDGE</span><h3 id="arch-title">The same terms mean the same thing</h3><p id="arch-copy">The Brain connects data to approved definitions, relationships and rules, including knowledge from documents and people. A tool can retrieve the definition and its evidence without creating its own version.</p><div class="guard"><b>Guardrails across the stack</b><span>Access by role. Source evidence. Traces, evaluation and costs.</span></div></div>
+ </div>
+ <p class="take">Keep knowledge and reusable workflows central. Keep the choice of assistant or app open.</p></div>
+ <aside class="speaker">Read the diagram from bottom to top. Explain data, definitions and workflows before discussing where people use them. Ask what happens if two tools use different definitions.</aside>
+</section>
+<section class="slide" id="learning" aria-labelledby="learn-h" hidden>
+ <div class="layout"><p class="eyebrow">The Company Brain in practice</p><h2 id="learn-h" tabindex="-1">MRI first. Improve through use.</h2>
+ <div class="cycle">
+ <article class="mri"><span class="kicker">Before a use case goes live</span><h3>AI Readiness MRI</h3><p>Start with a real task. Check whether the data and approved knowledge can support it.</p><div class="artifact"><small>OUTPUT</small><b>A gap, its evidence and the person who can resolve it</b></div></article>
+ <article class="loop"><span class="kicker">Once people use it</span><h3>Intelligence Improvement Loop</h3><ol><li>Capture questions, actions and feedback.</li><li>Tag what is missing: data, a rule, a skill or a playbook.</li><li>A curator proposes a fix. The owner approves it.</li><li>Test the change, then release it to connected tools.</li></ol></article></div>
+ <div class="return-path" aria-label="An approved fix returns to the tools, and new use generates feedback"><i aria-hidden="true"></i><span>Approved changes return to the tools. New use starts the next cycle.</span></div><p class="take">Readiness tells us what to fix before launch. In use, measure quality, impact, time and cost.</p></div>
+ <aside class="speaker">Distinguish checking readiness before launch from improving after launch. Ask who should approve a proposed change before it reaches users.</aside>
+</section>
+<section class="slide demo" id="demo" aria-labelledby="demo-h" hidden>
+ <div class="layout"><p class="eyebrow">Live walkthrough</p><h2 id="demo-h" tabindex="-1">Can the Brain explain its answer?</h2><p class="sub">In our simulation, follow one request from the first question to the business rule behind the answer.</p>
+ <div class="mission"><div><b>01</b><h3>Ask</h3><p>Which record and which definition did the Brain use?</p></div><div><b>02</b><h3>Diagnose</h3><p>What does the MRI flag as missing or unclear?</p></div><div><b>03</b><h3>Improve</h3><p>Who needs to approve a fix before other tools can reuse it?</p></div></div>
+ <p class="take">A useful answer is one you can verify. A useful gap is one someone can fix.</p></div>
+ <aside class="speaker">During the simulation, point out the source, the rule and the gap. Ask who could confirm a fix before others use it.</aside>
+</section>
+<section class="slide demo demo-title" id="demo-live" aria-labelledby="demo-live-h" hidden>
+ <div class="layout"><h2 id="demo-live-h" tabindex="-1">Demo!</h2></div>
+</section>
+<section class="slide closing" id="questions" aria-labelledby="questions-h" hidden>
+ <div class="layout">
+  <h2 id="questions-h" tabindex="-1"><span>Be curious.</span><span>Be creative.</span><span>Challenge assumptions.</span><span>Build with purpose.</span></h2>
+  <p class="questions-callout">Open for questions!</p>
+ </div>
+</section>
+</main>
+<footer class="nav"><button type="button" id="prev" class="quiet">Back</button><div class="progress"><span id="counter" aria-live="polite"></span><div class="meter" aria-hidden="true"><i id="bar"></i></div></div><button type="button" id="show-notes" class="quiet" aria-pressed="false">Notes</button><button type="button" id="next">Next</button></footer>
+</body></html>
